@@ -1,3 +1,5 @@
+(ver detalle mejor en reports)
+
 Reporte de calidad de datos -- TerraBovina / DMI (fuente Bomet, Kenya)
 Dataset fuente: "Animal performance and feed characteristics data used to estimate the IPCC Tier 2 enteric methane emissions for smallholder livestock systems in Bomet, Kenya" (Mendeley). Se usa unicamente el archivo/hojas de Activity data (peso vivo, condicion corporal, estado fisiologico, categoria edad/sexo, DMI); no se usa la informacion de Feedbasket.
 
